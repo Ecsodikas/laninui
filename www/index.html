@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laninui</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#333333" />
+</head>
+
+<body>
+    <header>
+        <h1>Todesanzeigen</h1>
+        <a href="add.html" class="nav-link">+ Hinzufügen</a>
+    </header>
+
+    <main>
+        <div class="filter-bar">
+            <input type="text" id="filter" placeholder="Nach Name filtern" />
+
+            <div class="date-filter-row">
+                <label for="dob-start">Geburtsdatum von:</label>
+                <input type="date" id="dob-start" />
+                <label for="dob-end">bis:</label>
+                <input type="date" id="dob-end" />
+            </div>
+
+            <div class="date-filter-row">
+                <label for="dod-start">Sterbedatum von:</label>
+                <input type="date" id="dod-start" />
+                <label for="dod-end">bis:</label>
+                <input type="date" id="dod-end" />
+            </div>
+
+            <button id="random-order">🔀 zufällig sortieren</button>
+        </div>
+        <div id="obituary-list"></div>
+    </main>
+
+
+    <div id="image-modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>

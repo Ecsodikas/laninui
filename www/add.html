@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todesanzeige hinzufügen</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+</head>
+
+<body>
+    <header>
+        <h1>Todesanzeige hinzufügen</h1>
+        <a href="index.html" class="nav-link">← Todesanzeigen</a>
+    </header>
+
+    <main>
+        <form id="obituary-form">
+            <label for="photo">Foto</label>
+            <input type="file" id="photo" accept="image/*" />
+
+            <label for="name">Name</label>
+            <input type="text" id="name" required />
+
+            <label for="dob">Geburtstag</label>
+            <input type="date" id="dob" required />
+
+            <label for="dod">Todestag</label>
+            <input type="date" id="dod" required />
+
+            <label for="location">Ort</label>
+            <input type="text" id="location" />
+
+            <label for="notes">Notizen</label>
+            <textarea id="notes"></textarea>
+
+            <button type="submit">Speichern</button>
+        </form>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

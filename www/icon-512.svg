@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stylized candle icon">
+  <rect width="512" height="512" rx="85" ry="85" fill="#f0f0f0"></rect>
+  <g transform="translate(128 85)">
+    <!-- Candle Body Split into 4 color blocks -->
+    <rect width="128" height="170" fill="#d32f2f"></rect>
+    <rect x="128" width="128" height="170" fill="#1976d2"></rect>
+    <rect y="170" width="128" height="170" fill="#388e3c"></rect>
+    <rect x="128" y="170" width="128" height="170" fill="#fbc02d"></rect>
+    <!-- Candle Flame -->
+    <ellipse cx="128" cy="0" rx="32" ry="54" fill="#ff7043"></ellipse>
+    <ellipse cx="128" cy="10" rx="22" ry="32" fill="#fff176"></ellipse>
+  </g>
+</svg>
